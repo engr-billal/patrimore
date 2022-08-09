@@ -4,6 +4,10 @@ import Home from './containers/Home'
 import PlanesPage from './containers/PlanesPage'
 import FrequentQuestionsPage from './containers/FrequentQuestionsPage'
 import ContactPage from './containers/ContactsPage'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	return (
@@ -22,4 +26,4 @@ function App() {
 	)
 }
 
-export default App
+export default App;
